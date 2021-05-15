@@ -18,3 +18,6 @@ MinGle*|国内版qttabbar优化得很好
 野峰*|小小意思聊表谢意。希望能持续更新维护
 YePing.L*|无
 Krause Alexander|无
+明月汉时光|无
+YePing.L|无
+小艺的舔狗|无
