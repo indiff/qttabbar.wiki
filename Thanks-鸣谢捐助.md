@@ -17,8 +17,8 @@ Solom**|无留言|$ 5.00 RMB
 MinGle*|国内版qttabbar优化得很好
 Victory*|国内版qttabbar优化得很好| $ 10.00 RMB
 野峰*|小小意思聊表谢意。希望能持续更新维护| $ 20.00 RMB
-YePing.L*|无
-Krause Alexander|无
+YePing.L*|无| 
+Krause Alexander|无| 
 明月汉时光|无|$ 50.00 RMB
 小艺的舔狗|无|$ 50.00 RMB
 无名|谢谢|$ 5.00 RMB
