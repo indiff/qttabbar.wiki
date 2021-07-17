@@ -10,14 +10,16 @@ chill* | 谢谢 软件好好用
 hao* | wik,谢谢
 *琳| 小巧而强大
 *奥|很不错的工具，谢谢
-**| 新年快乐 
+无名**| 谢谢，新年快乐 | $ 50.00 RMB
 Jimenez Casti*** Gonzalo|Make a donation
-Solom**|无留言
-沙鸥*| 沙鸥
+Solom**|无留言|$ 5.00 RMB
+沙鸥*| 谢谢| $ 5.00 RMB
 MinGle*|国内版qttabbar优化得很好
-野峰*|小小意思聊表谢意。希望能持续更新维护
+Victory*|国内版qttabbar优化得很好| $ 10.00 RMB
+野峰*|小小意思聊表谢意。希望能持续更新维护| $ 20.00 RMB
 YePing.L*|无
 Krause Alexander|无
-明月汉时光|无
-小艺的舔狗|无
-无名|谢谢
+明月汉时光|无|$ 50.00 RMB
+小艺的舔狗|无|$ 50.00 RMB
+无名|谢谢|$ 5.00 RMB
+Alexander Krau*|无|$ 5.00 USD
