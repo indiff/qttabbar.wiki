@@ -19,5 +19,5 @@ MinGle*|国内版qttabbar优化得很好
 YePing.L*|无
 Krause Alexander|无
 明月汉时光|无
-YePing.L|无
 小艺的舔狗|无
+无名|谢谢
