@@ -23,3 +23,4 @@ Krause Alexander|无| $ 50.00 RMB
 小艺的舔狗|无|$ 50.00 RMB
 无名|谢谢|$ 5.00 RMB
 Alexander Krau*|无|$ 5.00 USD
+欣•斯坦森|谢谢！好用，希望坚持更新下去|$ 10.00 RMB
