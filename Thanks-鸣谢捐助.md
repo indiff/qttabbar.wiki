@@ -25,3 +25,4 @@ Krause Alexander|无| $ 50.00 RMB
 Alexander Krau*|无|$ 5.00 USD
 欣•斯坦森|谢谢！好用，希望坚持更新下去|$ 10.00 RMB
 li|赞|$ 20.00 RMB
+Fariy stage|无|$ 1.00 RMB
