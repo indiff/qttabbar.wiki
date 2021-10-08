@@ -26,3 +26,4 @@ Alexander Krau*|无|$ 5.00 USD
 欣•斯坦森|谢谢！好用，希望坚持更新下去|$ 10.00 RMB
 li|赞|$ 20.00 RMB
 Fariy stage|无|$ 1.00 RMB
+多云有晴天|Sunday*|$ 5.00 RMB
