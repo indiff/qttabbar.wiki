@@ -34,3 +34,4 @@ Fariy stage|无|$ 1.00 RMB
 懿心懿意|qttabbar真好用|$ 5 RMB
 在路上|🧧一点心意|$ 88 RMB
 Will.Deng|小小心意，略表支持|$ 5 RMB
+bwt|好用|$ 1 RMB
