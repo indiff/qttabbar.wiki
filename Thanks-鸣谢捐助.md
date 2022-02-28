@@ -37,3 +37,5 @@ Will.Deng|小小心意，略表支持|$ 5 RMB
 bwt|好用|$ 1 RMB
 谢谢|谢谢|$ 5 RMB
 南京正源集团-伊荣华||$ 1 RMB
+赈安|qttabbar很好用|$ 5.20 RMB
+Rap_Z|加油真的很棒|$ 5.00 RMB
