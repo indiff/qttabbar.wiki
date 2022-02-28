@@ -1,14 +1,14 @@
 # 非常感谢，大家的支持/Thanks for suppport
 姓名 | 备注| 金额
 ------------ | ------------- | -------------
-吴* | 希望软件可以持续更新|  $ -RMB
-Nou* | cs生大赞！win10夜间模式来了，希望界面有更多自定义空间| $ -RMB
-Smile* | 感谢继续维护QTTabBar|  $ -RMB
-chill* | 谢谢 软件好好用|  $ -RMB
-刀厂八言* | 谢谢你|  $ -RMB
-王泓* | 挺喜欢qttabbar的，也用顺手了，加油！|  $ -RMB
-hao* | wik,谢谢|  $ -RMB
-*琳| 小巧而强大|  $ -RMB
+吴* | 希望软件可以持续更新|  $ 1RMB
+Nou* | cs生大赞！win10夜间模式来了，希望界面有更多自定义空间| $ 5RMB
+Smile* | 感谢继续维护QTTabBar|  $ 5RMB
+chill* | 谢谢 软件好好用|  $ 3RMB
+刀厂八言* | 谢谢你|  $ 10RMB
+王泓* | 挺喜欢qttabbar的，也用顺手了，加油！|  $ 5RMB
+hao* | wik,谢谢|  $ 6RMB
+*琳| 小巧而强大|  $ 5RMB
 *奥|很不错的工具，谢谢|  $ 5.00 RMB
 无名**| 谢谢，新年快乐 | $ 50.00 RMB
 Jimenez Casti*** Gonzalo|Make a donation| $ 50.00 RMB
