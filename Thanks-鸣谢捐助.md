@@ -14,7 +14,7 @@ hao* | wik,谢谢|  $ 6RMB
 Jimenez Casti*** Gonzalo|Make a donation| $ 50.00 RMB
 Solom**|无留言|$ 5.00 RMB
 沙鸥*| 谢谢| $ 5.00 RMB
-MinGle*|国内版qttabbar优化得很好
+MinGle*|国内版qttabbar优化得很好| $ 5.00 RMB
 Victory*|国内版qttabbar优化得很好| $ 10.00 RMB
 野峰*|小小意思聊表谢意。希望能持续更新维护| $ 20.00 RMB
 YePing.L*|无| $ 0.1 RMB
