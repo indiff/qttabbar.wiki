@@ -7,3 +7,6 @@
 # Windows11显示工具栏的方法/Show tools for qttabbar
 ## 资源管理器地址栏->输入“控制面板”->按下ALT->显示查看工具栏
 ![1638160076(1)](https://user-images.githubusercontent.com/501276/143809059-8b69322f-bf07-4a3e-b66a-db164b92282f.png)
+
+# 安装完成/Finish
+![image](https://user-images.githubusercontent.com/501276/158004118-3dc1e144-934b-473c-94ec-288dfc0d77cf.png)
