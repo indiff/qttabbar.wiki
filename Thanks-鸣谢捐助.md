@@ -44,3 +44,4 @@ Rap_Z|加油真的很棒|$ 5.00 RMB
 yi@翊|谢谢|$ 2.8 RMB
 ROBOT|好用|$ 1 RMB
 *|爱你|$ 0.52 RMB
+木人|gitee和知乎了解|$ 8.88 RMB
