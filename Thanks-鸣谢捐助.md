@@ -49,4 +49,5 @@ ROBOT|好用|$ 1 RMB
 用爱发电|无|$ 5.00 RMB
 当时我就吓傻啦|无|$ 10.00 RMB
 Alan|无|$ 18.00 RMB
-nine chapter|无|$ 1 RMB
+-|非常好用|$ 5.00 RMB
+nine chapter|谢谢|$ 1 RMB
