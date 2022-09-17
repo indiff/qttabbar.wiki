@@ -55,3 +55,4 @@ nine chapter|谢谢|$ 1 RMB
 lbw|无|$ 10 RMB
 木偶在流浪|软件真好用，感谢|$ 5 RMB
 rainsun|功能很赞，是我想要的|$ 10 RMB
+刘永 | 无 | $ 100 RMB
