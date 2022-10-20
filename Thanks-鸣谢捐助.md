@@ -59,3 +59,4 @@ rainsun|功能很赞，是我想要的|$ 10 RMB
 淡淡的追求 | 加油^0^~ | $ 10 RMB
 Sonny | 感谢开发了QTTabBar | $ 5 RMB
 X.Y. | 一点心意 | $ 6.66 RMB
+吴文超| 辛苦了 | $ 6.66 RMB
