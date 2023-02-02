@@ -1,4 +1,7 @@
 # 非常感谢，大家的支持/Thanks for suppport
+_如果您发现OTTabBar有用，请考虑做一个小的捐赠/If you find QTTabBar useful, please consider making a small donation._
+[Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7YNCVL5P9ZDY8)
+![image](https://user-images.githubusercontent.com/501276/216251984-14ec61f3-dae5-474b-8b9b-c36e1dcfc7cc.png)
 姓名 | 备注| 金额| 日期
 ------------ | ------------- | -------------| -------------
 吴* | 希望软件可以持续更新|  $ 1RMB|
@@ -70,3 +73,11 @@ VLEX| 辛苦了 | $ 10 RMB | 2022-11-30
 第十当铺| QtTabBar | $ 1 RMB | 2022-12-21
 lugwi| 爱你哟 | $ 10 RMB | 2023-01-07
 被风吹散的池塘| qttabar加油 | $ 5 RMB | 2023-01-26
+
+
+
+***
+
+_如果您发现OTTabBar有用，请考虑做一个小的捐赠/If you find QTTabBar useful, please consider making a small donation._
+[Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7YNCVL5P9ZDY8)
+![image](https://user-images.githubusercontent.com/501276/216251984-14ec61f3-dae5-474b-8b9b-c36e1dcfc7cc.png)
