@@ -2,6 +2,7 @@
 _如果您发现OTTabBar有用，请考虑做一个小的捐赠/If you find QTTabBar useful, please consider making a small donation._
 [Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7YNCVL5P9ZDY8)
 ![image](https://user-images.githubusercontent.com/501276/216251984-14ec61f3-dae5-474b-8b9b-c36e1dcfc7cc.png)
+#### 真诚感谢，手工记录，难免遗漏，如果有遗漏请联系微信 adgmtt
 姓名 | 备注| 金额| 日期
 ------------ | ------------- | -------------| -------------
 吴* | 希望软件可以持续更新|  $ 1RMB|
@@ -73,11 +74,19 @@ VLEX| 辛苦了 | $ 10 RMB | 2022-11-30
 第十当铺| QtTabBar | $ 1 RMB | 2022-12-21
 lugwi| 爱你哟 | $ 10 RMB | 2023-01-07
 被风吹散的池塘| qttabar加油 | $ 5 RMB | 2023-01-26
+123456| hoochanlon | $ 10 RMB | 2023-01-29
+初九Immerseddragon,noavailingof| 无 | $ 5 RMB | 2023-02-12 16:23:15
+前端开发根影| 无 | $ 1 RMB | 2023-02-13 18:22:46
+Wang Xin| 无 | $ 5 RMB | 2023-02-18 17:40:35
+Fighting少年| 请你河北蜜雪冰城 | $ 10 RMB | 2023-03-01 18:08:21
+迷糊的树| 希望win11也继续维护下去，系统自带的没这个好用| $ 20 RMB | 2023-03-15 21:33:21
+寒羽良| 感谢🙏大佬 | $ 10 RMB | 2023-03-19 16:37:31
+寒羽良| 感谢🙏大佬 | $ 10 RMB | 2023-03-19 16:39:08
+寒羽良| 三台电脑都感谢🙏一遍 | $ 10 RMB | 2023-03-19 16:39:51
+石越峰| 无 | $ 5 RMB | 2023-03-21 16:26:51
+凌建华| 加油继续开发方便的软件 | $ 5 RMB | 2023-03-22 17:08:08
 
-
-
-***
-
+#### 真诚感谢，手工记录，难免遗漏，如果有遗漏请联系微信 adgmtt
 _如果您发现OTTabBar有用，请考虑做一个小的捐赠/If you find QTTabBar useful, please consider making a small donation._
 [Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7YNCVL5P9ZDY8)
 ![image](https://user-images.githubusercontent.com/501276/216251984-14ec61f3-dae5-474b-8b9b-c36e1dcfc7cc.png)
