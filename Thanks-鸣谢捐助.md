@@ -1,6 +1,9 @@
 # 非常感谢，大家的支持/Thanks for suppport
 _如果您发现OTTabBar有用，请考虑做一个小的捐赠/If you find QTTabBar useful, please consider making a small donation._
 [Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7YNCVL5P9ZDY8)
+
+***
+
 ![image](https://user-images.githubusercontent.com/501276/216251984-14ec61f3-dae5-474b-8b9b-c36e1dcfc7cc.png)
 #### 真诚感谢，手工记录，难免遗漏，如果有遗漏请联系微信 adgmtt
 姓名 | 备注| 金额| 日期
